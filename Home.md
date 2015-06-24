@@ -1,14 +1,13 @@
-Welcome to the Space Engineers : Community Edition wiki!
+Welcome to the Space Engineers: Community Edition wiki!
 
-== Installation ==
+## Installation
 * Windows
-** [[Install/Windows/Choco|Using Chocolatey NuGet]] (Recommended)
-** [[Install/Windows/HardWay|The Hard Way]]
+  * [Using Chocolatey NuGet](Install/Windows/Choco) (Recommended)
+  * [The Hard Way](Install/Windows/HardWay)
+  * [Configuring Build Environment](Configure Build Environment)
 
 Linux and Mac are not currently supported.
 
-== Old Pages ==
-
-[[Change log|Change-log]] - see summary of latest changes  
+## Old Pages
 [[Initial setup|Initial-setup]] - how to setup things to run the game from Visual Studio  
 [[Visual Studio support|Visual-Studio-support]] - which version of Visual Studio to use, workarounds for older versions   
