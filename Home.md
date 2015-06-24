@@ -2,9 +2,9 @@ Welcome to the Space Engineers: Community Edition wiki!
 
 ## Installation
 * Windows
-  * [Using Chocolatey NuGet](Install/Windows/Choco) (Recommended)
-  * [The Hard Way](Install/Windows/HardWay)
-  * [Configuring-Build-Environment](Configure Build Environment)
+  * [Using Chocolatey NuGet](Install-Windows-Choco) (Recommended)
+  * [The Hard Way](Install-Windows-HardWay)
+  * [Configuring Build Environment](Configure-Build-Environment)
 
 Linux and Mac are not currently supported.
 
