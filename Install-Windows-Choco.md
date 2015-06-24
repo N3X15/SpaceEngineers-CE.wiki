@@ -24,4 +24,4 @@ Assuming you wish to clone to SpaceEngineers-CE:
 git clone https://github.com/N3X15/SpaceEngineers-CE.git SpaceEngineers-CE
 ```
 
-You should now have a bunch of code in a directory. [Let's compile it.](Compiling/Windows)
+You should now have a bunch of code in a directory. Now you need to [configure](Configure-Build-Environment) it.
