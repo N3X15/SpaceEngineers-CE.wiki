@@ -3,19 +3,20 @@ GitHub repository does not contain assets (models, textures and other big files)
 
 Example **user.props**:
 
-    <?xml version="1.0" encoding="utf-8"?> 
-    <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-      <ImportGroup Label="PropertySheets" />
-      <PropertyGroup Label="UserMacros" />
-      <PropertyGroup>
-        <ContentPath>d:\SteamLibrary\SpaceEngineers\Content</ContentPath>
-        <EffectsFromSources>true</EffectsFromSources>
-        <DataFromSources>true</DataFromSources>
-      </PropertyGroup>
-      <ItemDefinitionGroup />
-      <ItemGroup />
-    </Project>
-
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Label="PropertySheets"/>
+  <PropertyGroup Label="UserMacros"/>
+  <PropertyGroup>
+    <ContentPath>d:\SteamLibrary\SpaceEngineers\Content</ContentPath>
+    <EffectsFromSources>true</EffectsFromSources>
+    <DataFromSources>true</DataFromSources>
+  </PropertyGroup>
+  <ItemDefinitionGroup/>
+  <ItemGroup/>
+</Project>
+```
 Data definitions and Effects are included in repository and you can choose whether you want to use them from repository or from Steam content. **EffectsFromSources** and **DataFromSources** are two elements in **global.props** which influences that; repository is used by default.
 
 GitHub repository can be slightly ahead of content in Steam folder, because it's updated more often than the game. This can cause some minor issues, most of them can be resolved by using Data definitions from Steam content folder by setting 
