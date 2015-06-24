@@ -1,0 +1,27 @@
+This page tells you how to prepare a development environment using Chocolatey NuGet, a Windows package manager.
+
+**Note:** Requires administrative privileges.
+
+## Installing Chocolatey
+
+1. Start cmd.exe with administrative privileges. (Search for cmd in Start, right-click > Run as Administrator)
+2. Paste in the following and hit enter:
+```batch
+@powershell -NoProfile -ExecutionPolicy Bypass -Command "iex ((new-object net.webclient).DownloadString('https://chocolatey.org/install.ps1'))" && SET PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin
+```
+3. Close the command console window.
+
+## Installing pre-requisites
+4. Start cmd.exe with administrative privileges. Do **NOT** use the same window you installed chocolatey with, it will not work.  You MUST close and re-open it.
+5. Run the following to install Git for Windows, TortoiseGit, and VS2013 CE.
+```batch
+choco install -y git visualstudiocommunity2013 tortoisegit
+```
+
+## Cloning SECE
+Assuming you wish to clone to SpaceEngineers-CE:
+```batch
+git clone https://github.com/N3X15/SpaceEngineers-CE.git SpaceEngineers-CE
+```
+
+You should now have a bunch of code in a directory. [Let's compile it.](Compiling/Windows)
