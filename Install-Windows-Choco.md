@@ -12,10 +12,11 @@ This page tells you how to prepare a development environment using Chocolatey Nu
 3. Close the command console window.
 
 ## Installing pre-requisites
-4. Start cmd.exe with administrative privileges. Do **NOT** use the same window you installed chocolatey with, it will not work.  You MUST close and re-open it.
-5. Run the following to install Git for Windows, TortoiseGit, and VS2013 CE.
+4. Start cmd.exe with administrative privileges. 
+  * Do **NOT** use the same window you installed chocolatey with, it will not work.  You MUST close and re-open it, or the PATH will not update.
+5. Run the following to install Git for Windows, TortoiseGit, Python 2.7, and VS2013 CE.
 ```batch
-choco install -y git visualstudiocommunity2013 tortoisegit
+choco install -y git visualstudiocommunity2013 tortoisegit python2
 ```
 
 ## Cloning SECE
