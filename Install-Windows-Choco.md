@@ -14,10 +14,13 @@ This page tells you how to prepare a development environment using Chocolatey Nu
 ## Installing pre-requisites
 4. Start cmd.exe with administrative privileges. 
   * Do **NOT** use the same window you installed chocolatey with, it will not work.  You MUST close and re-open it, or the PATH will not update.
-5. Run the following to install Git for Windows, TortoiseGit, Python 2.7, and VS2013 CE.
+5. Run the following to install Git for Windows, TortoiseGit, Python 2.7, and VS2013 CE. 
 ```batch
 choco install -y git visualstudiocommunity2013 tortoisegit python2
 ```
+6.  You'll also need to install lxml for python from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#lxml). 
+  * Get the one labelled lxml-*X.X.X*-cp**27**-*whatever*-win_amd64.whl, where X.X.X is the highest.  Ignore whatever is in *whatever* for now.  Once downloaded, simply run `pip install path/to/lxml*.whl`
+  * If you have Visual Studio for Python installed, or an otherwise working Python build environment, use `pip install lxml` instead.
 
 ## Cloning SECE
 Assuming you wish to clone to SpaceEngineers-CE:
