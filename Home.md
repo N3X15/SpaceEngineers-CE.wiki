@@ -1,6 +1,6 @@
 Welcome to the Space Engineers: Community Edition wiki!
 
-## Installation
+## Compiling
 * Windows
   * [Using Chocolatey NuGet](Install-Windows-Choco) (Recommended)
   * [The Hard Way](Install-Windows-HardWay)
