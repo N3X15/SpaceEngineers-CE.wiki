@@ -2,6 +2,14 @@
 
 This page will record changes made to SECE.
 
+## DEVELOPMENT
+### Changes
+* **Added:** Installer now includes a framework for installing mods requiring modification of the installed files.
+* **Added:** Game compiles mods with debugging information.  This means mod crashes will now include line numbers.
+
+### Packaged Mods
+* **Added:** [Darky](http://forum.keenswh.com/threads/darky-shader-mod-make-darkness-great-again.7385983/), by plaYer2k
+
 ## 8/13/2016 - 01_148_001
 ### Changes
 * **Added:** Loading GUI verbosity - The loading screen will show background processes, for the curious.
