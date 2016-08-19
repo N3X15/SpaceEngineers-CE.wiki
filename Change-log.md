@@ -2,10 +2,11 @@
 
 This page will record changes made to SECE.
 
-## DEVELOPMENT
+## IN DEVELOPMENT
 ### Changes
 * **Added:** Installer now includes a framework for installing mods requiring modification of the installed files.
 * **Added:** Game compiles mods with debugging information.  This means mod crashes will now include line numbers.
+* **Added:** `Edit Settings > Advanced` now includes large ship and small ship max speed sliders.  No more hacking skyboxes.
 
 ### Packaged Mods
 * **Added:** [Darky](http://forum.keenswh.com/threads/darky-shader-mod-make-darkness-great-again.7385983/), by plaYer2k
